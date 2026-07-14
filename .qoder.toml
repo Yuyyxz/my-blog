@@ -1,0 +1,33 @@
+# Qoder 项目配置
+# 将此文件放在项目根目录，Qoder 会自动索引
+
+[project]
+name = "my-blog"
+type = "web-app"
+framework = "vue3-flask"
+
+[frontend]
+path = "frontend"
+framework = "vue3"
+build_command = "npm run build"
+dev_command = "npm run dev"
+output_dir = "dist"
+
+[backend]
+path = "backend"
+framework = "flask"
+database = "sqlite"
+entry_point = "run.py"
+
+[design]
+style = "linear-glassmorphism"
+primary_color = "#5e6ad2"
+background = "#08090a"
+font = "Inter Variable"
+
+[deployment]
+server = "alibaba-cloud"
+ip = "8.163.83.166"
+domain = "yukkxi.me"
+web_server = "nginx"
+wsgi = "gunicorn"

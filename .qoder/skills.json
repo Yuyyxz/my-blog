@@ -1,0 +1,33 @@
+{
+  "name": "my-blog",
+  "version": "1.0.0",
+  "description": "个人博客系统 - Vue3 + Flask",
+  "framework": "vue3-flask",
+  "skills": [
+    "frontend-design",
+    "ui-ux-pro-max",
+    "popular-web-designs",
+    "impeccable",
+    "high-end-visual-design",
+    "tailwind-patterns",
+    "vue-best-practices",
+    "flask-pro",
+    "python-pro",
+    "web-design-guidelines"
+  ],
+  "paths": {
+    "frontend": "frontend/src",
+    "backend": "backend/app",
+    "styles": "frontend/src/assets/styles",
+    "components": "frontend/src/components",
+    "views": "frontend/src/views"
+  },
+  "conventions": {
+    "css": "tailwind-v3",
+    "state": "pinia",
+    "router": "vue-router-4",
+    "api": "axios",
+    "database": "sqlite",
+    "auth": "jwt"
+  }
+}

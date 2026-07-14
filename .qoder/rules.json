@@ -1,0 +1,47 @@
+{
+  "rules": [
+    {
+      "name": "design-system",
+      "description": "Linear风格设计规范",
+      "patterns": ["*.vue", "*.css"],
+      "rules": {
+        "colors": {
+          "canvas": "#08090a",
+          "panel": "#0f1011",
+          "surface": "#191a1b",
+          "accent": "#5e6ad2",
+          "accent-bright": "#7170ff"
+        },
+        "typography": {
+          "font": "Inter Variable",
+          "features": ["cv01", "ss03"],
+          "weights": [400, 510, 590]
+        },
+        "borders": {
+          "subtle": "rgba(255,255,255,0.05)",
+          "standard": "rgba(255,255,255,0.08)"
+        }
+      }
+    },
+    {
+      "name": "component-patterns",
+      "description": "组件命名和结构规范",
+      "patterns": ["frontend/src/components/**/*.vue"],
+      "rules": {
+        "naming": "PascalCase",
+        "baseClasses": ["glass-card", "btn-primary", "btn-ghost", "input-glass"],
+        "transitions": "cubic-bezier(0.16, 1, 0.3, 1)"
+      }
+    },
+    {
+      "name": "api-patterns",
+      "description": "Flask API规范",
+      "patterns": ["backend/app/api/**/*.py"],
+      "rules": {
+        "auth": "jwt",
+        "response": "json",
+        "errorHandling": "try-catch"
+      }
+    }
+  ]
+}
